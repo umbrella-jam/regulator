@@ -1,5 +1,530 @@
 [
   {
+    "title": "Morgan Stanley Capital Services LLC, Morgan Stanley  Co. International PLC, and Morgan Stanley Europe SE",
+    "link": "https://www.sec.gov/files/litigation/admin/2026/34-107024.pdf",
+    "pubDate": "Tue, 01 Dec 2026 17:05:06 -0500",
+    "summary": "Morgan Stanley Capital Services LLC, Morgan Stanley amp; Co. International PLC, and Morgan Stanley Europe SE",
+    "source": "SEC Administrative"
+  },
+  {
+    "title": "Wilmington Trust Corporation",
+    "link": "https://www.sec.gov/files/litigation/admin/2026/34-107015.pdf",
+    "pubDate": "Tue, 01 Dec 2026 16:02:04 -0500",
+    "summary": "Wilmington Trust Corporation",
+    "source": "SEC Administrative"
+  },
+  {
+    "title": "Robinhood Financial, LLC",
+    "link": "https://www.sec.gov/files/litigation/admin/2026/34-107018.pdf",
+    "pubDate": "Tue, 01 Dec 2026 15:37:46 -0500",
+    "summary": "Robinhood Financial, LLC",
+    "source": "SEC Administrative"
+  },
+  {
+    "title": "Kathryn Jane Meredith, d/b/a KM Advisory Services and John Paul Harnish, d/b/a KM Advisory Services",
+    "link": "https://www.sec.gov/files/litigation/admin/2026/34-107020.pdf",
+    "pubDate": "Tue, 01 Dec 2026 15:02:20 -0500",
+    "summary": "Kathryn Jane Meredith, d/b/a KM Advisory Services and John Paul Harnish, d/b/a KM Advisory Services",
+    "source": "SEC Administrative"
+  },
+  {
+    "title": "BlueCrest Capital Management Limited",
+    "link": "https://www.sec.gov/files/litigation/admin/2026/34-107012.pdf",
+    "pubDate": "Tue, 01 Dec 2026 13:10:06 -0500",
+    "summary": "BlueCrest Capital Management Limited",
+    "source": "SEC Administrative"
+  },
+  {
+    "title": "BMW Agrees to Pay $23.7M To Resolve False Claims Act Allegations Relating to Evaded Customs Duties",
+    "link": "https://www.justice.gov/opa/pr/bmw-agrees-pay-237m-resolve-false-claims-act-allegations-relating-evaded-customs-duties",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "BMW of North America LLC, BMW Manufacturing Co. LLC, and BMW Consolidated Services Co. LLC (BMW), all of which import BMW motor vehicle parts into the United States, have <a href=\"https://www.justice.gov/opa/media/1474651/dl\">agreed</a> to pay $23,722,920.43 to resolve allegations that they violated the False Claims Act by knowingly avoiding customs duties owed on custom-made roof rails for BMW’s X7 vehicles.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Chinese ‘Businesswoman’ Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
+    "link": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A grand jury today charged a Chinese citizen encountered by U.S. Customs and Border Protection (CBP) at Detroit Metropolitan Airport in September with acting as an unregistered foreign agent and making false statements to federal agents.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Justice Department Obtains Remedies to Restore Competition in Critical Construction Products",
+    "link": "https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "The Antitrust Division announced today that it will require General Technologies Inc. (GTI) to refrain from conduct that would preserve its monopoly in products used in reinforcing concrete structures and to disclaim intellectual property acquired from a former competitor. These remedies address harm to competition caused by GTI’s acquisitions of its former rivals, Precision-Hayes International and P.T. Atlas Manufacturing.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Justice Department Supports Christian Groups’ Lawsuits Seeking Relief for Youth and Educational Programs",
+    "link": "https://www.justice.gov/opa/pr/justice-department-supports-christian-groups-lawsuits-seeking-relief-youth-and-educational",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "The Justice Department filed two statements of interest this week in support of motions for preliminary injunctions filed by two Christian groups seeking to use their property for religious educational or youth activities. In both cases, the religious groups assert that the local zoning ordinances, on their face, treat religious assembly use worse than comparable nonreligious assembly use, in violation of the Religious Land Use and Institutionalized Persons Act (RLUIPA).",
+    "source": "DOJ"
+  },
+  {
+    "title": "Mexican Drug Trafficker Pleads Guilty to Drug Trafficking Conspiracy",
+    "link": "https://www.justice.gov/opa/pr/mexican-drug-trafficker-pleads-guilty-drug-trafficking-conspiracy",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Luis Alberto Marquez Marquez, 47, a Mexican national, pleaded guilty to one count of conspiracy to import more than 500 grams or more of methamphetamine and 400 grams or more of fentanyl into the United States.",
+    "source": "DOJ"
+  },
+  {
+    "title": "West Roxbury Man Sentenced for Fraudulently Obtaining COVID-Relief Funds",
+    "link": "https://www.justice.gov/usao-ma/pr/west-roxbury-man-sentenced-fraudulently-obtaining-covid-relief-funds",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "BOSTON – A West Roxbury man was sentenced on Nov. 18, 2026, in federal court in Boston for fraudulently obtaining pandemic-related relief funds from the Paycheck Protection Program (PPP).",
+    "source": "DOJ"
+  },
+  {
+    "title": "Probationary Member of the Trinitarios Admits to Racketeering Conspiracy and Murder",
+    "link": "https://www.justice.gov/usao-ma/pr/probationary-member-trinitarios-admits-racketeering-conspiracy-and-murder",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "BOSTON – A member of the Haverhill Chapter of the Trinitarios pleaded guilty on Nov. 18, 2026 to racketeering charges, including the murder of a man in September 2025.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Miami Developer Agrees to Plead Guilty to Defrauding Pandemic Relief Loan Programs",
+    "link": "https://www.justice.gov/usao-ma/pr/miami-developer-agrees-plead-guilty-defrauding-pandemic-relief-loan-programs",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "BOSTON – A Miami, Fla. real estate developer has been charged and has agreed to plead guilty to his alleged role in a 2020 scheme to defraud pandemic relief programs.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Georgia Man Pleads Guilty to Attempted Sex Trafficking, Transportation of a Minor and Receipt of Child Pornography",
+    "link": "https://www.justice.gov/usao-ma/pr/georgia-man-pleads-guilty-attempted-sex-trafficking-transportation-minor-and-receipt",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "BOSTON – A Georgia man pleaded guilty on Nov. 20, 2026 in federal court in Boston to attempting to traffic and transport a minor, as well as receipt of child sexual abuse material (CSAM).",
+    "source": "DOJ"
+  },
+  {
+    "title": "Peabody Man Sentenced to Prison for Theft of Government Money",
+    "link": "https://www.justice.gov/usao-ma/pr/peabody-man-sentenced-prison-theft-government-money",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "BOSTON – A Peabody, Mass man was sentenced on Nov. 18, 2026 in federal court in Boston for fraudulently obtaining over $100,000 in coronavirus relief funds.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Illegal Alien from the Dominican Republic Pleads Guilty to Fentanyl Distribution",
+    "link": "https://www.justice.gov/usao-ma/pr/illegal-alien-dominican-republic-pleads-guilty-fentanyl-distribution",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "BOSTON – A Dominican national unlawfully residing in Worcester, Mass. pleaded guilty on Nov. 17, 2026 in federal court in Worcester to distributing fentanyl pills.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Gang Member Pleads Guilty to Drug Trafficking Conspiracy",
+    "link": "https://www.justice.gov/usao-ma/pr/gang-member-pleads-guilty-drug-trafficking-conspiracy",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "BOSTON – A South Easton, Mass. man who is a member of the Self-Made gang pleaded guilty on Nov. 19, 2026 in federal court in Boston to drug conspiracy charges.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Cambridge Man Sentenced to 11 Years in Prison for Drug and Gun Offenses",
+    "link": "https://www.justice.gov/usao-ma/pr/cambridge-man-sentenced-11-years-prison-drug-and-gun-offenses",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "BOSTON – A previously convicted felon from Cambridge, Mass. was sentenced on Nov. 18, 2026 in federal court in Boston for possessing cocaine intended for distribution and unlawfully possessing a firearm in furtherance of drug trafficking while a convicted felon.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Two Anchorage residents sentenced to decades in prison for fentanyl trafficking and money laundering conspiracies",
+    "link": "https://www.justice.gov/usao-ak/pr/two-anchorage-residents-sentenced-decades-prison-fentanyl-trafficking-and-money",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "Repeat Drug Trafficker Sentenced to More Than 10 Years in  Federal Prison for Trafficking Methamphetamine",
+    "link": "https://www.justice.gov/usao-wdar/pr/repeat-drug-trafficker-sentenced-more-10-years-federal-prison-trafficking",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "El Dorado Hills man sentenced to 15 years in prison for receipt of child sex abuse material",
+    "link": "https://www.justice.gov/usao-edca/pr/el-dorado-hills-man-sentenced-15-years-prison-receipt-child-sex-abuse-material",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Kevin Dail Meadors, 58, of El Dorado Hills, was sentenced today to 15 years in prison for receiving child sexual abuse material (CSAM).",
+    "source": "DOJ"
+  },
+  {
+    "title": "Naugatuck Man Sentenced to More Than 19 Years in Prison for Sexually Exploiting Dozens of Children He Targeted Online",
+    "link": "https://www.justice.gov/usao-ct/pr/naugatuck-man-sentenced-more-19-years-prison-sexually-exploiting-dozens-children-he",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "SEAN SAYER, 23, of Naugatuck, was sentenced today by U.S. District Judge Victor A. Bolden in New Haven to 235 months of imprisonment and a lifetime of supervised release for sexually exploiting numerous children he targeted online.",
+    "source": "DOJ"
+  },
+  {
+    "title": "New Haven Man Sentenced to Nearly 10 Years in Federal Prison for Trafficking Narcotics, Violating Supervised Release",
+    "link": "https://www.justice.gov/usao-ct/pr/new-haven-man-sentenced-nearly-10-years-federal-prison-trafficking-narcotics-violating",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "MARIANO IRIZARRY, also known as “Pop” and “Papo,” 43, of New Haven, was sentenced today by U.S. District Judge Sarala V. Nagala in Hartford to 116 months of imprisonment and five years of supervised release for distributing narcotics and for violating the conditions of his supervised release from a prior federal conviction.",
+    "source": "DOJ"
+  },
+  {
+    "title": "New Milford Man Admits Trafficking Fentanyl Pills",
+    "link": "https://www.justice.gov/usao-ct/pr/new-milford-man-admits-trafficking-fentanyl-pills",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "ROHYDY CASTELLANOS, 35, of New Milford, pleaded guilty yesterday before U.S. District Judge Victor A. Bolden in New Haven to a narcotics trafficking offense.",
+    "source": "DOJ"
+  },
+  {
+    "title": "D.C. Man Sentenced to 118 Months in Narcotics Trafficking Conspiracy Linked to Drug Supplier Incarcerated in Texas",
+    "link": "https://www.justice.gov/usao-dc/pr/dc-man-sentenced-118-months-narcotics-trafficking-conspiracy-linked-drug-supplier",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Jermaine Auzurae Horne, 46, of the District of Columbia, was sentenced today in U.S. District Court to&nbsp;118&nbsp;months in prison in connection with a conspiracy to distribute fentanyl and cocaine with a prisoner incarcerated in a federal facility in Texas, announced U.S. Attorney Jeanine Pirro.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Jury Convicts D.C. Father Who Terrorized and Abused His Two Children for Years",
+    "link": "https://www.justice.gov/usao-dc/pr/jury-convicts-dc-father-who-terrorized-and-abused-his-two-children-years",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Dominique Reed, 34, of Washington, D.C., was found guilty yesterday by a D.C. Superior Court jury for numerous felony child cruelty charges, announced U.S. Attorney Jeanine Ferris Pirro.",
+    "source": "DOJ"
+  },
+  {
+    "title": "St. Petersburg Man Sentenced to Nine Years in Federal Prison for Receipt and Possession of Child Sexual Abuse Material",
+    "link": "https://www.justice.gov/usao-mdfl/pr/st-petersburg-man-sentenced-nine-years-federal-prison-receipt-and-possession-child",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Tampa, Florida –&nbsp;Jonathan Richmond (32, St. Petersburg) has been sentenced by U.S. District Judge Virginia M. Hernandez Covington to 9 years in federal prison, followed by 20 years of supervised release, for receipt and possession of child sexual abuse material (CSAM). He was also ordered to register as a sex offender and pay $20,000 in restitution to victims of the offense. Richmond pleaded guilty on June 10, 2026. U.S. Attorney Gregory W. Kehoe made the announcement.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Cape Coral Man Sentenced to More Than 19 Years for Distributing Controlled Substances",
+    "link": "https://www.justice.gov/usao-mdfl/pr/cape-coral-man-sentenced-more-19-years-distributing-controlled-substances",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Fort Myers, Florida –&nbsp;Carlos Juan Tellado&nbsp;III&nbsp;(37, Cape Coral) has been sentenced by U.S. District Judge&nbsp;Sheri Polster Chappell to 19 years and 7&nbsp;months in federal prison for distributing controlled substances. The court also ordered Tellado to forfeit cash, the proceeds of the offense that was recovered from his residence during the execution of a search warrant.&nbsp;Tellado pleaded guilty on&nbsp;May 7, 2026. U.S. Attorney Gregory W. Kehoe made the announcement.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Punta Gorda Man Sentenced to Four Years in Federal Prison for Possession of Child Sexual Abuse Material",
+    "link": "https://www.justice.gov/usao-mdfl/pr/punta-gorda-man-sentenced-four-years-federal-prison-possession-child-sexual-abuse",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Fort Myers, Florida – Robert Wesley Bustard (78, Punta Gorda) has been sentenced by U.S. District Judge Sheri Polster Chappell to 4 years in federal prison, followed by 10 years of supervised release, for possession of child sexual abuse material (CSAM). He was also ordered to register as a sex offender. Bustard pleaded guilty on August 25, 2026. U.S. Attorney Gregory W. Kehoe made the announcement.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Gainesville Man Pleads Guilty to Distribution of Methamphetamine",
+    "link": "https://www.justice.gov/usao-ndfl/pr/gainesville-man-pleads-guilty-distribution-methamphetamine",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>Gainesville, Florida</strong>&nbsp;– Harold Eugene Young, 41, of Gainesville, Florida, pleaded guilty in federal court to possession with intent to distribute more than 50 grams of methamphetamine. The plea was announced by John P. Heekin, United States Attorney for the Northern District of Florida.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Pensacola Felon Pleads Guilty to Federal Fentanyl Trafficking and Firearms Charges",
+    "link": "https://www.justice.gov/usao-ndfl/pr/pensacola-felon-pleads-guilty-federal-fentanyl-trafficking-and-firearms-charges",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>Pensacola, Florida</strong>&nbsp;– Timothy Donail Knight, 25, of Pensacola, Florida, pleaded guilty in federal court to possession with intent to distribute fentanyl, possession of a firearm in furtherance of a drug trafficking crime, and possession of a firearm and ammunition by a convicted felon. The plea was announced by John P. Heekin, United States Attorney for the Northern District of Florida.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Pensacola Woman Pleads Guilty to Federal Drug Trafficking and Money Laundering Charges",
+    "link": "https://www.justice.gov/usao-ndfl/pr/pensacola-woman-pleads-guilty-federal-drug-trafficking-and-money-laundering-charges",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>Pensacola, Florida</strong>&nbsp;– Elaynna Parker, 31, of Pensacola, Florida, and Seattle, Washington, pleaded guilty in federal court on one count of conspiracy to distribute a controlled substance, one count of conspiracy to commit money laundering, and two counts of money laundering through high end jewelry purchases. John P. Heekin, United States Attorney for the Northern District of Florida announced the plea.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Columbus Man Sentenced to 15 Years for Trafficking Methamphetamine",
+    "link": "https://www.justice.gov/usao-mdga/pr/columbus-man-sentenced-15-years-trafficking-methamphetamine",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "COLUMBUS, Ga. – A Columbus resident who was on state probation for manufacturing methamphetamine was sentenced to serve 15 years in federal prison today for distributing high-purity methamphetamine following a coordinated law enforcement investigation into drug trafficking in the city.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Two Idaho Men Sentenced to Federal Prison for Separate Sex Crimes Involving Minor Children",
+    "link": "https://www.justice.gov/usao-id/pr/two-idaho-men-sentenced-federal-prison-separate-sex-crimes-involving-minor-children-1",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "U.S. Attorney&nbsp;John C. Shirts&nbsp;announced the outcomes in two separate District of Idaho cases in which the defendants were sentenced to 22 years, and 5 years in federal prison, respectively, for sex crimes against minor children.",
+    "source": "DOJ"
+  },
+  {
+    "title": "New Orleans Man Pleads Guilty to Importing Drugs from India",
+    "link": "https://www.justice.gov/usao-edla/pr/new-orleans-man-pleads-guilty-importing-drugs-india",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>NEW ORLEANS, LA –</strong>&nbsp;<strong>MARQUEL HORTON</strong>, (<strong>HORTON),</strong> age 41, of New Orleans, pled guilty on November 17, 2026 to conspiracy to import tapentadol, a schedule II-controlled substance, into the United States from India, in violation of Title 21 U.S.C. §&nbsp;952(a), 960(a)(1) and (b)(3), and 963, announced U.S. Attorney David I Courcelle.",
+    "source": "DOJ"
+  },
+  {
+    "title": "New Orleans Man Sentenced for Federal Drug Offense",
+    "link": "https://www.justice.gov/usao-edla/pr/new-orleans-man-sentenced-federal-drug-offense",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>NEW ORLEANS, LA –&nbsp;</strong>U.S. Attorney David I. Courcelle announced that <strong>TOMMIE NASH, a.k.a. “Bubba”</strong>, age 51, of New Orleans, LA, was sentenced by U.S. District Judge Sarah Vance on November 18, 2026, to 18 months imprisonment followed by three years of supervised release after&nbsp;<strong>NASH&nbsp;</strong>previously pled guilty to one count of distributing fentanyl.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "U.S. Attorney for the Western District of Louisiana Announces Department of Justice 2026 Community-Oriented Policing Services Grants",
+    "link": "https://www.justice.gov/usao-wdla/pr/us-attorney-western-district-louisiana-announces-department-justice-2026-community",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "Former USCIS Contractor Pleads Guilty to Theft of Government Property",
+    "link": "https://www.justice.gov/usao-md/pr/former-uscis-contractor-pleads-guilty-theft-government-property",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>Greenbelt, Maryland</strong> –&nbsp;A Maryland man pled guilty in federal court, today, to a felony theft charge in connection with stealing government computer equipment. Bankole Olaniyi Akinfe, 49, of Laurel, is charged with theft of government property.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Washington, D.C. Man Pleads Guilty to Federal Manslaughter, DUI Charges in Fatal Crash That Killed Two Children",
+    "link": "https://www.justice.gov/usao-md/pr/washington-dc-man-pleads-guilty-federal-manslaughter-dui-charges-fatal-crash-killed-two",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>Greenbelt, Maryland</strong> – A Washington, D.C. man pled guilty in federal court, today, to driving-under-the-influence charges, stemming from a fatal crash that killed two children on the Baltimore-Washington (BW) Parkway in Maryland. Aaron Croom, 24, pled guilty to involuntary manslaughter, driving under the influence of alcohol, reckless driving, and leaving the scene of an accident resulting in death in connection with the fatal crash.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Maryland Political Campaign Treasurer Pleads Guilty to Embezzlement Charges",
+    "link": "https://www.justice.gov/usao-md/pr/maryland-political-campaign-treasurer-pleads-guilty-embezzlement-charges",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>Baltimore, Maryland</strong> –&nbsp;A Maryland man, who served as a treasurer for several political candidates and organizations, pled guilty in federal court, today, to a charge in connection with an embezzlement scheme. James Appel, 58, of Annapolis, pled guilty to wire fraud after he embezzled more than $100,000 from a Maryland State Delegate’s campaign accounts and misappropriated an additional $100,000 from an Anne Arundel County community organization.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Multi-Agency Baltimore Public-Safety Initiative, Including HSTF Operation, Targets Drug Traffickers, Armed Offenders, and Violent Fugitives",
+    "link": "https://www.justice.gov/usao-md/pr/multi-agency-baltimore-public-safety-initiative-including-hstf-operation-targets-drug",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>Baltimore, Maryland</strong> –&nbsp;Today, the U.S. Attorney’s Office for the District of Maryland announced&nbsp;the results of a coordinated federal, state, and local public-safety initiative conducted throughout October and November 2026 targeting violent crime, drug trafficking, firearms trafficking, and fugitives operating in Baltimore and its surrounding communities.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Repeat Drug Trafficker Sentenced to 125 Months in Prison for Conspiracy to Distribute Methamphetamine in Large-Scale Drug Trafficking Case",
+    "link": "https://www.justice.gov/usao-mn/pr/repeat-drug-trafficker-sentenced-125-months-prison-conspiracy-distribute-methamphetamine",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "Man Sentenced to 32 Months in Prison for Possession of Stolen FBI Firearms",
+    "link": "https://www.justice.gov/usao-mn/pr/man-sentenced-32-months-prison-possession-stolen-fbi-firearms",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "Former 911 Dispatcher Sentenced to 12 ½ Years in Prison for Trying to Coerce Teen into Sexual Activity",
+    "link": "https://www.justice.gov/usao-edmo/pr/former-911-dispatcher-sentenced-12-12-years-prison-trying-coerce-teen-sexual-activity",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Karlie Blankenship tried to coerce a child into sexual activity at the behest of her husband, a former deputy sheriff.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Maryland Heights Man Sentenced to 20 Years in Prison for Arranging Mother’s Murder",
+    "link": "https://www.justice.gov/usao-edmo/pr/maryland-heights-man-sentenced-20-years-prison-arranging-mothers-murder",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Andrew C. Hubbard hatched a plan to kill his mother with cocaine base that had been spiked with a lethal dose of fentanyl or heroin, but she was fatally shot.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Memphis Man Sentenced to 12 Years in Prison for Child Sex Trafficking",
+    "link": "https://www.justice.gov/usao-edmo/pr/memphis-man-sentenced-12-years-prison-child-sex-trafficking",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Mack Mitchell pleaded guilty to one count of sex trafficking of a minor.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Virtual High School Teacher from Lawson, Missouri Faces Multiple Child Porn Charges",
+    "link": "https://www.justice.gov/usao-wdmo/pr/virtual-high-school-teacher-lawson-missouri-faces-multiple-child-porn-charges",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Corey Thomas Bush, 37, of Lawson, Mo., was indicted by a federal grand jury with charges related to the online exploitation of a minor.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Browning woman sentenced to 15 months in prison for robbery attempt",
+    "link": "https://www.justice.gov/usao-mt/pr/browning-woman-sentenced-15-months-prison-robbery-attempt",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A Browning woman who tried to rob an acquaintance after a day of drinking was sentenced today to 15 months in prison, followed by three years of supervised release.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Washington man sentenced to 22 years in prison for trafficking large amounts of meth while armed",
+    "link": "https://www.justice.gov/usao-mt/pr/washington-man-sentenced-22-years-prison-trafficking-large-amounts-meth-while-armed",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A Washington man, who trafficked nearly 2 pounds of meth onto the Flathead Indian Reservation with three firearms, was sentenced today to 22 years in prison, followed by 10 years of supervised release.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Butte man sentenced to 12 years in prison for attempting to traffic meth, fentanyl",
+    "link": "https://www.justice.gov/usao-mt/pr/butte-man-sentenced-12-years-prison-attempting-traffic-meth-fentanyl",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A Butte man who attempted to traffic illicit drugs mailed from Arizona was sentenced Monday to 12 years in prison, followed by five years of supervised release.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Department of Justice Announces Nearly $150 Million to Hire More Than 1,000 Law Enforcement Officers and Deputies Including 8 for Nebraska",
+    "link": "https://www.justice.gov/usao-ne/pr/department-justice-announces-nearly-150-million-hire-more-1000-law-enforcement-officers",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Through the Office of Community Oriented Policing Services (COPS Office), the Department of Justice announced on November 24, 2026, that it has awarded nearly $150 million under the 2026 COPS Hiring Program (CHP).&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Nigerian Man Sentenced for Conspiracy to Commit Wire Fraud",
+    "link": "https://www.justice.gov/usao-ne/pr/nigerian-man-sentenced-conspiracy-commit-wire-fraud",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Sheriff Opeyemi Olalere, 43, of Nigeria, was sentenced on November 19, 2026, in federal court in Omaha, Nebraska, for conspiracy to commit wire fraud.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Omaha Man Sentenced to 10 Months for Conspiracy to Commit Bank Fraud and Possessing Stolen Mail",
+    "link": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-10-months-conspiracy-commit-bank-fraud-and-possessing-stolen-mail",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Jose Morales, 26, of Omaha, Nebraska, was sentenced November 20, 2026, in federal court in Omaha for conspiracy to commit bank fraud and possession of stolen mail.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Omaha Man Sentenced to 132 months for Possession of Child Pornography",
+    "link": "https://www.justice.gov/usao-ne/pr/omaha-man-sentenced-132-months-possession-child-pornography",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Jonathan M. Vidlak, 34, of Omaha, Nebraska, was sentenced on November 20 2026, in federal court in Omaha for possession of child pornography.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "U.S. Attorney Charges Elementary School Administrator With Sexually Exploiting A Child And Possessing Child Pornography",
+    "link": "https://www.justice.gov/usao-sdny/pr/us-attorney-charges-elementary-school-administrator-sexually-exploiting-child-and",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "United States Attorney for the Southern District of New York, Jamie McDonald,&nbsp;announced today the unsealing of a Complaint charging JOHN HENRY GRIFFITHS, with sexual exploitation of a child and possession of child sexual abuse material. GRIFFITHS was taken into federal custody yesterday morning and presented yesterday afternoon before U.S. Magistrate Judge Andrew E. Krause in White Plains federal court and detained.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Stark County Drug Trafficker Sentenced to 15 Years in Prison",
+    "link": "https://www.justice.gov/usao-ndoh/pr/akron-drug-trafficker-sentenced-15-years-prison",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A 45-year-old man has been sentenced to federal prison for trafficking substantial amounts of controlled substances throughout Stark County.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Repeat Drug Offender Sentenced to Nearly Six Years in Federal Prison for Fentanyl Trafficking",
+    "link": "https://www.justice.gov/usao-or/pr/repeat-drug-offender-sentenced-nearly-six-years-federal-prison-fentanyl-trafficking",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A Portland man with an extensive criminal history was sentenced to nearly six years in federal prison after admitting to possessing fentanyl for distribution and being found with more than 123 grams of the deadly drug during a traffic stop in Polk County.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Mexico-Based Drug Trafficker Sentenced to 41 Months in Federal Prison for Trafficking Fentanyl, Meth, Heroin, and Cocaine in Oregon",
+    "link": "https://www.justice.gov/usao-or/pr/mexico-based-drug-trafficker-sentenced-41-months-federal-prison-trafficking-fentanyl",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A Mexican national unlawfully residing in the United States who worked on behalf of a Mexico-based drug trafficking organization and distributed fentanyl, methamphetamine, heroin, and cocaine throughout the Portland metropolitan area was sentenced today to federal prison, announced U.S. Attorney Scott E. Bradford.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Homeland Security Task Force Investigation Leads to Luzerne County Man Being Sentenced to 198 Months’ Imprisonment for Drug Trafficking Offense",
+    "link": "https://www.justice.gov/usao-mdpa/pr/homeland-security-task-force-investigation-leads-luzerne-county-man-being-sentenced",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "Fentanyl Trafficker Sentenced to Five Years in Federal Prison",
+    "link": "https://www.justice.gov/usao-ri/pr/fentanyl-trafficker-sentenced-five-years-federal-prison-0",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PROVIDENCE -&nbsp;</strong>A Pawtucket man was sentenced today in U.S. District Court for his role in a fentanyl trafficking conspiracy investigated by the Federal Bureau of Investigation (FBI) Safe Streets Task Force.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "VELUX Agrees to Pay $11M to Resolve False Claim Act Allegations",
+    "link": "https://www.justice.gov/usao-sc/pr/velux-agrees-pay-11m-resolve-false-claim-act-allegations",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>COLUMBIA, S.C.</strong>&nbsp;— VELUX Greenwood, LLC and VELUX America, LLC have agreed to pay $11 million to resolve allegations that they made false certifications in connection with applications for and receipt of first-draw Paycheck Protection Program (PPP) loans.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Beaumont drug trafficker sentenced to federal prison for dealing methamphetamine in Orange County",
+    "link": "https://www.justice.gov/usao-edtx/pr/beaumont-drug-trafficker-sentenced-federal-prison-dealing-methamphetamine-orange",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A Beaumont man has been sentenced to over 17 years in federal prison for drug trafficking violations in the Eastern District of Texas, announced U.S. Attorney Jay R. Combs.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Jefferson County felon sentenced to federal prison for possession of ammunition",
+    "link": "https://www.justice.gov/usao-edtx/pr/jefferson-county-felon-sentenced-federal-prison-possession-ammunition",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A Beaumont convicted felon has been sentenced to federal prison for a possessing ammunition in the Eastern District of Texas, announced U.S.&nbsp;Attorney Jay R. Combs.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Jefferson County felon sentenced to federal prison for firearms violation",
+    "link": "https://www.justice.gov/usao-edtx/pr/jefferson-county-felon-sentenced-federal-prison-firearms-violation-2",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A Port Arthur felon has been sentenced to federal prison for a firearms violation in the Eastern District of Texas, announced U.S.&nbsp;Attorney Jay R. Combs.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Lancaster police officer charged with federal child pornography offense",
+    "link": "https://www.justice.gov/usao-ndtx/pr/lancaster-police-officer-charged-federal-child-pornography-offense",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "United States Attorney for the Northern District of Texas Ryan Raybould announced that Tyler Etheridge, a police officer with the Lancaster Texas Police Department, has been charged via criminal complaint with receipt of child pornography.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Federal inmate gets 20 years for soliciting murder of prison officials",
+    "link": "https://www.justice.gov/usao-sdtx/pr/federal-inmate-gets-20-years-soliciting-murder-prison-officials",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A 39-year-old man with ties to New Jersey has been ordered to federal prison for solicitating the murder of multiple federal law enforcement officers",
+    "source": "DOJ"
+  },
+  {
+    "title": "Houston man sent to prison for multiple violent carjackings",
+    "link": "https://www.justice.gov/usao-sdtx/pr/houston-man-sent-prison-multiple-violent-carjackings",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "A 23-year-old Houston man has been sentenced for multiple violent carjackings in the Houston area, one of which resulted in the victim being shot",
+    "source": "DOJ"
+  },
+  {
+    "title": "Justice Department awards more than $6M to SDTX law enforcement agencies",
+    "link": "https://www.justice.gov/usao-sdtx/pr/justice-department-awards-more-6m-sdtx-law-enforcement-agencies",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Eleven law enforcement agencies in the Southern District of Texas will receive more than $6.6 million through the Office of Community Oriented Policing Services (COPS Office) and the 2026 COPS Hiring Program (CHP)",
+    "source": "DOJ"
+  },
+  {
+    "title": "Florida Man Indicted in El Paso with Providing Material Support to a Designated Foreign Terrorist Organization as Homeland Security Task Force Cracks Down on Stolen Vehicles Being Placed in Cartel Hands",
+    "link": "https://www.justice.gov/usao-wdtx/pr/florida-man-indicted-el-paso-providing-material-support-designated-foreign-terrorist",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Jaleel Adonis Davis was charged with six counts related to material support of a designated foreign terrorist organization and interstate transportation of stolen property",
+    "source": "DOJ"
+  },
+  {
+    "title": "Illegal Alien from Mexico Sentenced to Prison for Drug Crimes after Law Enforcement Seized 21,000 Fentanyl Pills in Utah",
+    "link": "https://www.justice.gov/usao-ut/pr/illegal-alien-mexico-sentenced-prison-drug-crimes-after-law-enforcement-seized-21000",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "<strong>SALT LAKE CITY</strong> – An illegal alien from Mexico was sentenced to two years’ imprisonment for drug trafficking crimes after law enforcement recovered approximately 21,000 fentanyl pills in the District of Utah.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Barre City, Vermont Man Charged with Illegal Possession of a Firearm as a Felon",
+    "link": "https://www.justice.gov/usao-vt/pr/barre-city-vermont-man-charged-illegal-possession-firearm-felon",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "Philadelphia Man Sentenced to 24 Months for Unlawfully Possessing a Firearm as a Convicted Felon",
+    "link": "https://www.justice.gov/usao-vt/pr/philadelphia-man-sentenced-24-months-unlawfully-possessing-firearm-convicted-felon",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "St. Albans Man Charged with Distribution of Cocaine Base",
+    "link": "https://www.justice.gov/usao-vt/pr/st-albans-man-charged-distribution-cocaine-base",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "Newport News man sentenced to 10 years in prison for sexually exploiting two minors online",
+    "link": "https://www.justice.gov/usao-edva/pr/newport-news-man-sentenced-10-years-prison-sexually-exploiting-two-minors-online",
+    "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "summary": "Fabian Paul Oskierko, 23, of Newport News, was sentenced to 10 years in prison for sexually exploiting two minors online.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Gresham Worldwide, Inc. f/k/a Giga-tronics Incorporated",
+    "link": "https://www.sec.gov/files/litigation/admin/2026/34-107010.pdf",
+    "pubDate": "Mon, 30 Nov 2026 20:45:58 -0500",
+    "summary": "Gresham Worldwide, Inc. f/k/a Giga-tronics Incorporated",
+    "source": "SEC Administrative"
+  },
+  {
     "title": "DeVere USA, Inc.",
     "link": "https://www.sec.gov/files/litigation/admin/2026/34-107011.pdf",
     "pubDate": "Mon, 30 Nov 2026 17:12:12 -0500",
@@ -394,6 +919,34 @@
   {
     "title": "Huntington Man Pleads Guilty to Federal Drug Crime",
     "link": "https://www.justice.gov/usao-sdwv/pr/huntington-man-pleads-guilty-federal-drug-crime-39",
+    "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "Lafayette Man Sentenced to 15 Years in Federal Prison for Fentanyl Trafficking and Firearm Offenses After SWAT Takedown",
+    "link": "https://www.justice.gov/usao-wdla/pr/lafayette-man-sentenced-15-years-federal-prison-fentanyl-trafficking-and-firearm",
+    "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "Warm Springs Man Charged with Producing and Distributing Child Sexual Abuse Material, Sexual Abuse of a Minor, and Cyberstalking",
+    "link": "https://www.justice.gov/usao-or/pr/warm-springs-man-charged-producing-and-distributing-child-sexual-abuse-material-sexual",
+    "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>Taylor Jayreon Arthur</strong>, 21, an enrolled member of the Confederated Tribes of Warm Springs, is charged with production of child pornography, distribution of child pornography, sexual abuse of a minor, and cyberstalking.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Honduran National Unlawfully Residing in the United States Pleads Guilty After FBI Seizes More Than 130 Grams of Fentanyl at Portland Park",
+    "link": "https://www.justice.gov/usao-or/pr/honduran-national-unlawfully-residing-us-pleads-guilty-after-fbi-seizes-more-130-grams",
+    "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>Cesar Eduardo Aguilar Cruz</strong>, a 24-year-old Honduran national unlawfully residing in the United States, has pleaded guilty to possession with intent to distribute fentanyl, a charge that carries a mandatory minimum sentence of five years in federal prison, a maximum sentence of 40 years in federal prison, and a fine of up to $5 million.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Michigan Man Pleads Guilty to Fentanyl Crime",
+    "link": "https://www.justice.gov/usao-sdwv/pr/michigan-man-pleads-guilty-fentanyl-crime-4",
     "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
     "summary": "",
     "source": "DOJ"
@@ -1778,6 +2331,34 @@
     "source": "DOJ"
   },
   {
+    "title": "U.S. Attorney For The Eastern District Of Oklahoma Announces Contribution To Protecting Americans From Fraud In Largest-Ever Crackdown On Scammers",
+    "link": "https://www.justice.gov/usao-edok/pr/us-attorney-eastern-district-oklahoma-announces-contribution-protecting-americans",
+    "pubDate": "Tue, 24 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> United States Attorney Christopher J. Wilson joined Attorney General Todd Blanche and other law enforcement officials in announcing decisive action against foreign and domestic scams. The Justice Department’s historic surge in resources to protect Americans from criminal scam networks and online fraud follows President Trump’s Executive Order 14390 directing a government-wide crackdown.Since the anti-scam surge began on March 6, Assistant U.S. Attorneys and Criminal Division trial attorneys have obtained wide-ranging results in over 85 federal districts across the country. In total, Justice Department prosecutors achieved milestones, including new charges, extraditions, guilty verdicts, and criminal sentences, in over 400 cases against over 800 defendants.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Holdenville Resident Pleads Guilty To Illegally Possessing Firearms And Ammunition",
+    "link": "https://www.justice.gov/usao-edok/pr/holdenville-resident-pleads-guilty-illegally-possessing-firearms-and-ammunition",
+    "pubDate": "Tue, 24 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> The United States Attorney’s Office for the Eastern District of Oklahoma announced that Bryant Sterling Florie, Jr., a/k/a Bryant Florie, Jr., a/k/a Bryant Sterling Florie, age 36, of Holdenville, Oklahoma, entered a guilty plea to one count of Felon in Possession of Firearm and Ammunition, punishable by up to 15 years in prison and a $250,000 fine.The Indictment charged Florie with knowingly possessing one 9mm Luger caliber, semi-automatic pistol, one .38 Special caliber revolver, 20 rounds of 9mm Luger ammunition, four rounds of .38 Special ammunition, and one spent .38 Special caliber cartridge case on or about November 15, 2025, after having been previously convicted of a crime punishable by more than one year imprisonment.",
+    "source": "DOJ"
+  },
+  {
+    "title": "McAlester Resident Sentenced For Illegally Possessing Firearms",
+    "link": "https://www.justice.gov/usao-edok/pr/mcalester-resident-sentenced-illegally-possessing-firearms",
+    "pubDate": "Tue, 24 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> The United States Attorney’s Office for the Eastern District of Oklahoma announced that Larry Douglas Martin, age 55, of McAlester, Oklahoma, was sentenced to 27 months in prison for one count of Felon in Possession of Firearm.On January 13, 2026, Martin pleaded guilty to the charge. &nbsp;According to investigators, on April 26, 2024, Pittsburg County deputies investigating a “shots fired” call located Martin in possession of a semi-automatic rifle and a semi-automatic pistol. &nbsp;At the time of the investigation, Martin had been previously convicted of a crime punishable by more than one year imprisonment.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Muskogee Resident Sentenced For Illegally Possessing Unregistered Firearm",
+    "link": "https://www.justice.gov/usao-edok/pr/muskogee-resident-sentenced-illegally-possessing-unregistered-firearm",
+    "pubDate": "Tue, 24 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> The United States Attorney’s Office for the Eastern District of Oklahoma announced that Denim Cole Adams, age 22, of Muskogee, Oklahoma, was sentenced to 34 months in prison for one count of Possession of an Unregistered Firearm.On November 14, 2025, Adams pleaded guilty to the charge. &nbsp;According to investigators, on July 4, 2024, law enforcement discovered Adams in possession of a 12-gauge, pump-action shotgun with a barrel of less than 18 inches in length. &nbsp;The firearm was not registered to him in the National Firearms Registration and Transfer Record.",
+    "source": "DOJ"
+  },
+  {
     "title": "GTV Media Group, Inc., Saraca Media Group, Inc., and Voice of Guo Media, Inc.",
     "link": "https://www.sec.gov/files/litigation/admin/2026/34-106972.pdf",
     "pubDate": "Mon, 23 Nov 2026 18:14:21 -0500",
@@ -2401,6 +2982,13 @@
     "source": "DOJ"
   },
   {
+    "title": "Nine Illegal Aliens from Venezuela Sentenced for Roles in Nashville Sex Trafficking Organization as Part of Homeland Security Task Force Initiative",
+    "link": "https://www.justice.gov/usao-mdtn/pr/nine-illegal-aliens-venezuela-sentenced-roles-nashville-sex-trafficking-organization",
+    "pubDate": "Mon, 23 Nov 2026 12:00:00 +0000",
+    "summary": "",
+    "source": "DOJ"
+  },
+  {
     "title": "Senior Leader of the Sinaloa Cartel and One of FBI’s Ten Most Wanted Fugitives Arrested in Mexico Following a Homeland Security Task Force Investigation",
     "link": "https://www.justice.gov/opa/pr/senior-leader-sinaloa-cartel-and-one-fbis-ten-most-wanted-fugitives-arrested-mexico",
     "pubDate": "Sat, 21 Nov 2026 12:00:00 +0000",
@@ -2986,6 +3574,13 @@
     "link": "https://www.justice.gov/usao-ndms/pr/repeat-offender-sentenced-decade-behind-bars-following-jury-conviction-carroll-county",
     "pubDate": "Fri, 20 Nov 2026 12:00:00 +0000",
     "summary": "Corleone Pate, Jr., 22, of Lexington, Mississippi has been sentenced to serve 125 months for Hobbs Act Robbery with the Use of a Firearm. The evidence presented at trial earlier this year, demonstrated that, Pate robbed the Dollar General in the Black Hawk community at gunpoint—holding two people hostage while he waited for the safe to open. The swift response from the Carroll County Sheriff’s Office and assisting agencies led to his identification and subsequent capture in the woods of northern Holmes County hours later.&nbsp;",
+    "source": "DOJ"
+  },
+  {
+    "title": "Springfield Man Sentenced to 48 Months for Firearm Possession",
+    "link": "https://www.justice.gov/usao-cdil/pr/springfield-man-sentenced-48-months-firearm-possession",
+    "pubDate": "Fri, 20 Nov 2026 12:00:00 +0000",
+    "summary": "SPRINGFIELD, Ill. – A Springfield, Illinois man, Edward Jordan, 57, was sentenced on November 18, 2026, to 48 months in prison, to be followed by a 2-year term of supervised release, for unlawfully possessing a firearm as a convicted felon.",
     "source": "DOJ"
   },
   {
@@ -3766,6 +4361,34 @@
     "source": "DOJ"
   },
   {
+    "title": "Tulsa Resident Sentenced For Illegally Possessing Firearm And Ammunition",
+    "link": "https://www.justice.gov/usao-edok/pr/tulsa-resident-sentenced-illegally-possessing-firearm-and-ammunition-0",
+    "pubDate": "Thu, 19 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> The United States Attorney’s Office for the Eastern District of Oklahoma announced that Dwight Lowaine McGee, age 48, of Tulsa, Oklahoma, was sentenced to 46 months in prison for one count of Felon in Possession of Firearm and Ammunition.On May 27, 2026, McGee pleaded guilty to the charge. &nbsp;According to investigators, on December 4, 2025, McGee knowingly possessed one semi-automatic pistol and 8 rounds of ammunition after having been previously convicted of a crime punishable by more than one year imprisonment.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Tahlequah Resident Sentenced For Voluntary Manslaughter",
+    "link": "https://www.justice.gov/usao-edok/pr/tahlequah-resident-sentenced-voluntary-manslaughter",
+    "pubDate": "Thu, 19 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> The United States Attorney’s Office for the Eastern District of Oklahoma announced that Colby Lin Deerinwater, a/k/a Colby Lyn Deerinwater, age 31, of Tahlequah, Oklahoma, was sentenced to sixty-three months in prison for one count of Voluntary Manslaughter in Indian Country.On October 9, 2026, Deerinwater pleaded guilty to the charge. &nbsp;According to investigators, on July 5, 2024, Deerinwater punched the victim in the chest with a knife, then left the scene on foot. &nbsp;Law enforcement officers apprehended Deerinwater, armed with two knives, in a nearby alley a short time later. &nbsp;The victim, who was transported to an area hospital, died from the injury.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Okmulgee Resident Pleads Guilty To Assault Of Dating Partner By Strangulation And Illegally Possessing Firearm And Ammunition",
+    "link": "https://www.justice.gov/usao-edok/pr/okmulgee-resident-pleads-guilty-assault-dating-partner-strangulation-and-illegally",
+    "pubDate": "Thu, 19 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> The United States Attorney’s Office for the Eastern District of Oklahoma announced that Migell Monrico Don Shirley Goudeau, a/k/a Migell Monrico Don Sh Goudeau, a/k/a Migell Monirco Goudeau, age 33, of Okmulgee, Oklahoma, entered a guilty plea to one count of Assault of a Spouse, Intimate Partner, and Dating Partner by Strangulation and Attempting to Strangle, punishable by up to 10 years in prison and a $250,000 fine, one count of &nbsp;Felon in Possession of Firearm and Ammunition, punishable by up to 15 years in prison and a $250,000 fine, and one count of &nbsp;Felon in Possession of a Firearm while Subject to a Protective Order, punishable by up to 15 years in prison and a $250,000 fine.The Indictment alleged that on or about September 26, 2025, Goudeau assaulted a spouse, intimate partner, or dating partner by strangling or attempting to strangulate them.The Indictment further charged Goudeau with knowingly possessing a semi-automatic pistol and 14 rounds of ammunition on February 19, 2026, after having been previously convicted of a crime punishable by more than one year imprisonment, and while knowingly subject to a court order issued by the Muscogee (Creek) Nation District Court restraining him from harassing, stalking, or threatening an intimate partner.",
+    "source": "DOJ"
+  },
+  {
+    "title": "McAlester Resident Sentenced For Illegally Possessing Firearm And Ammunition",
+    "link": "https://www.justice.gov/usao-edok/pr/mcalester-resident-sentenced-illegally-possessing-firearm-and-ammunition-0",
+    "pubDate": "Thu, 19 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> The United States Attorney’s Office for the Eastern District of Oklahoma announced that John Edward Peasha, II, a/k/a John E. Peasha, Jr., age 44, of McAlester, Oklahoma, was sentenced to 25 months in prison for one count of Felon in Possession of Firearm and Ammunition.On June 16, 2026, Peasha pleaded guilty to the charge. According to investigators, on February 6, 2026, law enforcement arrested Peasha on an outstanding warrant and discovered Peasha to be in possession of one 9mm semi-automatic pistol and 11 rounds of ammunition. &nbsp;At the time of arrest, Peasha had previously been convicted of a crime punishable by more than one year imprisonment.",
+    "source": "DOJ"
+  },
+  {
     "title": "Keith A. Rosenbaum",
     "link": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26687",
     "pubDate": "Wed, 18 Nov 2026 16:23:12 -0500",
@@ -4400,6 +5023,20 @@
     "link": "https://www.justice.gov/usao-wdar/pr/fayetteville-man-sentenced-142-months-federal-prison-drug-trafficking",
     "pubDate": "Wed, 18 Nov 2026 12:00:00 +0000",
     "summary": "",
+    "source": "DOJ"
+  },
+  {
+    "title": "McCurtain County Residents Sentenced For Roles In Federal Drug Conspiracy",
+    "link": "https://www.justice.gov/usao-edok/pr/mccurtain-county-residents-sentenced-roles-federal-drug-conspiracy",
+    "pubDate": "Wed, 18 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> The United States Attorney’s Office for the Eastern District of Oklahoma announced sentencing of two co-defendants for their roles in a federal drug conspiracy.Eric Dean Sparkman, age 40, of Idabel, Oklahoma, was sentenced to 87 months in prison for one count of Drug Conspiracy, and to 87 months in prison for one count of Distribution of Methamphetamine. &nbsp;The Court ordered the terms to be served concurrently.Reginald Dondrale Bailey, a/k/a/ Reggie Bailey, age 47, of Haworth, Oklahoma, was sentenced to 120 months in prison for one count of Drug Conspiracy on October 1, 2026.",
+    "source": "DOJ"
+  },
+  {
+    "title": "Hughes County Resident Sentenced For Illegally Possessing Firearms And Ammunition",
+    "link": "https://www.justice.gov/usao-edok/pr/hughes-county-resident-sentenced-illegally-possessing-firearms-and-ammunition",
+    "pubDate": "Wed, 18 Nov 2026 12:00:00 +0000",
+    "summary": "<strong>MUSKOGEE, OKLAHOMA –</strong> The United States Attorney’s Office for the Eastern District of Oklahoma announced that Lariat Wayne Jagger, age 32, of Holdenville, Oklahoma, was sentenced to 37 months in prison for one count of Felon in Possession of Firearm and Ammunition.On February 17, 2026, Jagger pleaded guilty to the charge. &nbsp;According to investigators, on July 2, 2025, law enforcement discovered Jagger in possession of one 12-gauge, pump-action shotgun and 13 rounds of 12-gauge ammunition after having been previously convicted of a crime punishable by more than one year imprisonment.",
     "source": "DOJ"
   },
   {
@@ -190769,5 +191406,75 @@
     "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
     "summary": "",
     "source": "Executive Office of the President"
+  },
+  {
+    "title": "United States files action to recover more than $1 billion in cryptocurrency assets stolen by North Korean cyber actors in Binance hack",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/united-states-files-action-to-recover-more-than-1-billion-in-cryptocurrency-assets-stolen-by-north-korean-cyber-actors-in-binance-hack",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
+  },
+  {
+    "title": "9 illegal aliens from Venezuela sentenced for roles in Nashville sex trafficking organization as part of Homeland Security Task Force initiative",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/9-illegal-aliens-from-venezuela-sentenced-for-roles-in-nashville-sex-trafficking-organization-as-part-of-homeland-security-task-force-initiative",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
+  },
+  {
+    "title": "Norwalk man admits role in Success Village Apartments embezzlement conspiracy",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/norwalk-man-admits-role-in-success-village-apartments-embezzlement-conspiracy",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
+  },
+  {
+    "title": "ISIS supporter sentenced to 15 years in prison for concealing his role in creating and disseminating terrorist propaganda via social media",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/isis-supporter-sentenced-to-15-years-in-prison-for-concealing-his-role-in-creating-and-disseminating-terrorist-propaganda-via-social-media",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
+  },
+  {
+    "title": "North Carolina return preparers sentenced to prison in pandemic-relief fraud scheme",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/north-carolina-return-preparers-sentenced-to-prison-in-pandemic-relief-fraud-scheme",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
+  },
+  {
+    "title": "Law firm owner indicted for willful failure to file tax returns",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/law-firm-owner-indicted-for-willful-failure-to-file-tax-returns",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
+  },
+  {
+    "title": "Albuquerque man charged with diverting estate funds for personal use",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/albuquerque-man-charged-with-diverting-estate-funds-for-personal-use",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
+  },
+  {
+    "title": "Dallas tax preparer indicted in multi-million-dollar tax fraud scheme and false loan application",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/dallas-tax-preparer-indicted-in-multi-million-dollar-tax-fraud-scheme-and-false-loan-application",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
+  },
+  {
+    "title": "Homeland Security Task Force investigation results in multiple illegal aliens from Mexico sentenced to federal prison for drug trafficking and firearm possession in West Tennessee",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/homeland-security-task-force-investigation-results-in-multiple-illegal-aliens-from-mexico-sentenced-to-federal-prison-for-drug-trafficking-and-firearm-possession-in-west-tennessee",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
+  },
+  {
+    "title": "Kansas realtor indicted for tax evasion, failure to file tax returns, and pandemic relief fraud",
+    "link": "https://www.irs.gov/compliance/criminal-investigation/kansas-realtor-indicted-for-tax-evasion-failure-to-file-tax-returns-and-pandemic-relief-fraud",
+    "pubDate": "",
+    "summary": "",
+    "source": "IRS Criminal Investigation"
   }
 ]
